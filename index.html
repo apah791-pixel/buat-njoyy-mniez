@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Untuk Kamu, Selalu 🤍</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --maroon:#7b2d3a;
+      --pink:#f6c1cc;
+      --cream:#fdf6f0;
+      --dark:#3a2a2a;
+    }
+
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family:'Inter', sans-serif;
+      background:linear-gradient(to bottom, var(--cream), #fff);
+      color:var(--dark);
+      overflow-x:hidden;
+    }
+
+    section{
+      min-height:100vh;
+      padding:80px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .card{
+      max-width:800px;
+      background:#fff;
+      border-radius:24px;
+      padding:50px 30px;
+      box-shadow:0 20px 60px rgba(0,0,0,.08);
+      text-align:center;
+      animation:fadeUp 1.2s ease;
+    }
+
+    h1,h2{
+      font-family:'Playfair Display', serif;
+      color:var(--maroon);
+    }
+
+    h1{
+      font-size:2.5rem;
+      margin-bottom:20px;
+    }
+
+    h2{
+      font-size:2rem;
+      margin-bottom:16px;
+    }
+
+    p{
+      line-height:1.8;
+      font-size:1.05rem;
+      margin-bottom:16px;
+    }
+
+    .hint{
+      font-size:.9rem;
+      opacity:.7;
+      margin-top:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 32px;
+      background:var(--maroon);
+      color:white;
+      border-radius:50px;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#5f1f2a;
+      transform:translateY(-2px);
+    }
+
+    .memory{
+      background:var(--cream);
+    }
+
+    .list{
+      text-align:left;
+      max-width:600px;
+      margin:0 auto;
+    }
+
+    .list li{
+      margin-bottom:14px;
+    }
+
+    .secret{
+      display:none;
+    }
+
+    .heart{
+      font-size:2rem;
+      animation:float 2s infinite ease-in-out;
+    }
+
+    @keyframes fadeUp{
+      from{opacity:0; transform:translateY(30px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    @keyframes float{
+      0%,100%{transform:translateY(0);}
+      50%{transform:translateY(-10px);}
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      font-size:.85rem;
+      opacity:.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section>
+  <div class="card">
+    <div class="heart">🤍</div>
+    <h1>Hai, Kamu.</h1>
+    <p>
+      Ini bukan website biasa.  
+      Ini adalah ruang kecil yang aku buat diam-diam,  
+      berisi hal-hal yang mungkin nggak selalu aku ucapkan.
+    </p>
+    <p>
+      Kalau kamu sudah di sini,  
+      artinya kamu siap membuka satu per satu kenangan kecil kita.
+    </p>
+    <a href="#story" class="btn">Masuk Pelan-Pelan</a>
+    <div class="hint">scroll perlahan ya, jangan buru-buru 🤍</div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story" class="memory">
+  <div class="card">
+    <h2>Cerita Kita</h2>
+    <p>
+      Kita mulai dari hal yang sederhana.  
+      Obrolan kecil, candaan receh, dan momen yang awalnya terasa biasa.
+    </p>
+    <p>
+      Tapi entah sejak kapan,  
+      hal-hal sederhana itu jadi rumah yang selalu aku cari.
+    </p>
+    <p>
+      Dari hari pertama kenal, sampai sekarang…  
+      aku masih merasa beruntung bisa jatuh cinta sama orang yang sama.
+    </p>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section>
+  <div class="card">
+    <h2>Hal-Hal Kecil yang Paling Aku Ingat</h2>
+    <ul class="list">
+      <li>☕ Cara kamu cerita sambil lupa waktu</li>
+      <li>📱 Chat “hati-hati ya” yang selalu muncul tanpa diminta</li>
+      <li>😄 Ketawa kamu yang kadang lebih lucu dari leluconnya</li>
+      <li>🌧️ Momen capek tapi tetap saling nunggu</li>
+      <li>🤍 Diam bareng tanpa harus banyak kata</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SECRET TRIGGER -->
+<section id="trigger" class="memory">
+  <div class="card">
+    <h2>Sedikit Rahasia</h2>
+    <p>
+      Ada satu bagian yang nggak langsung kelihatan.  
+      Seperti perasaan yang nggak selalu aku tunjukkan.
+    </p>
+    <p>
+      Kalau kamu sudah sejauh ini,  
+      berarti kamu memang pantas membukanya.
+    </p>
+    <button class="btn" onclick="openSecret()">Buka Rahasianya</button>
+  </div>
+</section>
+
+<!-- SECRET -->
+<section class="secret" id="secret">
+  <div class="card">
+    <h2>Untuk Kamu, yang Aku Pilih</h2>
+    <p>
+      Terima kasih sudah bertahan,  
+      sudah sabar, dan tetap ada meski aku nggak selalu sempurna.
+    </p>
+    <p>
+      Aku nggak janji semuanya akan selalu mudah,  
+      tapi aku janji akan selalu berusaha ada di sisimu.
+    </p>
+    <p>
+      Semoga nanti,  
+      kita masih bisa mengingat hari ini sambil tersenyum.
+    </p>
+    <p>
+      Selamat Hari Valentine 🤍  
+      dari seseorang yang sangat mencintaimu.
+    </p>
+  </div>
+</section>
+
+<footer>
+  Dibuat dengan hati, bukan template.
+</footer>
+
+<script>
+  function openSecret(){
+    document.getElementById('secret').style.display = 'flex';
+    document.getElementById('secret').scrollIntoView({behavior:'smooth'});
+  }
+</script>
+
+</body>
+</html>
